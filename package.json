@@ -1,0 +1,21 @@
+{
+  "name": "ludo-rooms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ludo with rooms, voice chat and emoji — play 2 to 6 friends online",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.7.5"
+  }
+}
